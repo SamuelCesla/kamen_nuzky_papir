@@ -1,0 +1,1 @@
+# kamen_nuzky_papir
